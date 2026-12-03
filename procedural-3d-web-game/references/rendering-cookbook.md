@@ -267,6 +267,35 @@ just the mesh; restarts dispose bodies.
 - Headless verification of WebGPU needs `--gpu` on real hardware; keep a WebGL fallback path
   or a check that reports "WebGPU unavailable" instead of a black screen.
 
+## Toy-diorama sea look (Boatload, Dec 2026; owner: "turned out really good")
+Reverse-engineered from a reference video and rebuilt in `WebGPURenderer` + TSL in 27 rounds
+(`~/src/boatload/docs/DIORAMA-LOG.md`, `src/diorama/`). WebGPURenderer's own WebGL2 backend
+(`?forceWebGL`) gave the same look, which matters for OBS browser sources. Biggest wins, in order:
+- **Camera:** telephoto lenses (18–34°), a high follow camera at a 30–45° down angle, and
+  circular-bokeh depth of field (three's `dof` node) with a narrow focus band. Keep the blur
+  scale modest: at daylight, every glint becomes a bokeh disc ("fish-scale").
+- **Water:**
+  - Gerstner swell shared between the GPU and the CPU, with hull buoyancy from 5 points.
+  - Screen-space refraction, Beer-Lambert absorption and projected caustics on the bed.
+  - Foam that measures the slope of the bed: a thin line at piles and walls, a lapping band on beaches.
+  - A wake drawn into a ping-pong render target.
+  - Fresnel sky, glitter, and water colour per region.
+  - A broad, slow ripple layer carries the reflections; fine ripple layers tile and grid the glitter.
+- **Light:**
+  - Ambient occlusion in post (GTAO).
+  - Stronger sun against a lower sky fill.
+  - A worn-edge highlight.
+  - Calm bloom (lamps clip easily).
+  - One rig drives time of day and weather.
+- **Models:** a Blender toy kit (`blender/toykit.py`) of chunky bevelled props with trim (shingles,
+  shutters, rope-bound piles), placed by a seeded layout and instanced, with wind in the vertex
+  stage. Terrain is generated from the game's collision circles, so collision is unchanged.
+  Models were the last row to climb; build them at clay-prop quality from the start.
+- **Judging:** a fresh Claude judge plus Gemini watching our reel and the reference video together
+  (upload both, as in `~/.video-qa/ref_breakdown.py`). Score held-out cameras as well as the reel.
+  Run the local VLM video QA (`~/.video-qa/video_qa.py`) on each reel. It caught a reef ghosting
+  through a storm wave.
+
 ## Assets strategy
 | Strategy | Used by | Pros | Cons |
 |---|---|---|---|
