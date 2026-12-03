@@ -296,6 +296,31 @@ Reverse-engineered from a reference video and rebuilt in `WebGPURenderer` + TSL 
   Run the local VLM video QA (`~/.video-qa/video_qa.py`) on each reel. It caught a reef ghosting
   through a storm wave.
 
+## In-game map drawn from the world itself (Boatload chart, Dec 2026)
+
+A hand-made or generated map drifts the moment the world is reshaped ("the map doesn't look like the islands").
+Derive it, as an offline build step with committed output:
+
+- **Top-down from the real renderer.** Put the game's own camera far above (3 km) with a matching narrow lens (3
+  degrees): a perspective camera this far away is orthographic for practical purposes, so no second camera or post
+  pipeline is needed. Offset it a hair south of its target so "up" is north. Switch distance fog off from the
+  capture script (override the fog's near/far), not in shipped code.
+- **Exact land mask for free.** Looking straight down, the camera's far plane is a level plane. Hide the sea and
+  sky, set `camera.far = height - 0.12` and everything below the waterline is clipped: what is left is exactly what
+  stands above water (ground, rocks, piers). Use it as the coast mask and as foam-free land colour.
+- **Stylise pixel for pixel** (posterise, ink the mask edge, hatch, wash) so nothing moves. A paint-over can
+  restyle but must never be the source of shapes.
+- **One frame for art and marker.** If islands must be drawn larger than true scale, enlarge them in the map's
+  coordinate function (an exact, same-scale cell round each island; the sea between compressed; piecewise-linear
+  rulers per axis stay foldless), and place art, player marker, trail and fog through that same function.
+  Enlarging only the art puts the marker on land while the ship is at sea.
+- **Tests that hold it there.** A committed land mask checked against terrain height and collision shapes (and
+  failing when mirrored, turned or shifted), plus a stamp of the terrain and props each drawing was made from, so
+  changing an island fails a test until the map step is rerun.
+- Judge it with a side-by-side per island (world from above, map cell) and a fresh critic asked "does each island
+  on the map clearly look like the island in the world?". Expect the smallest, sparsest island to fail first:
+  give its shoals body and name its landmarks.
+
 ## Assets strategy
 | Strategy | Used by | Pros | Cons |
 |---|---|---|---|
