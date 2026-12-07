@@ -96,6 +96,10 @@ held-out, with each row's spread), the before/after evidence side by side, kept 
 the stuck rows and *why* (usually structural), and 2–3 next directions with a recommendation. If
 the user reacts to the result, their reaction outranks the panel in the next run.
 
+Then clean up: keep the baseline, the final and the held-out evidence. Delete the media of the
+reverted and intermediate rounds (keep their scores and notes), plus any losing variants, so a
+climb doesn't leave gigabytes behind.
+
 ## Gotchas
 
 - **Evaluators that see the diff grade the effort, not the result.** Evidence only.

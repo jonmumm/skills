@@ -93,8 +93,13 @@ The critic only sees evidence, so evidence is the product. Build `scripts/round.
 only and never shown to critics in between. Every family playtest note becomes a scenario hook
 in it ("start from the planet we landed on"), so real failures stay in the evidence for good.
 
-Commit each round's evidence under `critic/rounds/NN/`. Open the session video for the user
-at each round: they will want to watch it, and their reaction outranks the scorecard.
+Keep each round's evidence under `critic/rounds/NN/` and commit only its small files (marks,
+scores, notes), never the media. Open the session video for the user at each round: they will
+want to watch it, and their reaction outranks the scorecard.
+
+**Prune as you go.** After round NN is graded, delete the media (png, jpg, webp, mp4, webm,
+wav, y4m) of every round older than the newest 3, except the best-scoring round. Keep their
+marks and notes. 50+ rounds of full evidence filled a 2 TB disk (Dec 2026).
 
 **Prove the rig, then freeze it.** Before round 01, show that every automatic check can fail:
 point it at a build with a forced fault (a black or white TV via a scenario hook, a muted mix, a

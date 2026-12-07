@@ -103,7 +103,11 @@ Rules that make the evidence trustworthy:
   cropped marketing hero of a Watch floating on a desktop page.
 - Run **`checks.json` before critics**. A failing overflow / type-floor / target check is a hard
   gate for that row; don't ask a critic to "feel" a bug the rig already measured.
-- Commit each round's evidence under `critic/rounds/NN/`. Open the flow recordings for the user.
+- Keep each round's evidence under `critic/rounds/NN/`, committing only the small files (marks,
+  merged reviews, proposals), never the media. Open the flow recordings for the user.
+- **Prune as you go.** After a round is merged, delete the media of every round older than the
+  newest 3, except the best-scoring one, and delete losing concept prototypes once a winner is
+  picked. Keep their marks and reviews.
 - **Prove the rig, then freeze it** (as in `aaa-hillclimb` Step 1): before round 01, feed every
   check a deliberate fault (a tiny tap target, low-contrast text, 9 px body type, clipped label,
   words on a kid screen, a wrong scenario) and confirm it fails. Gate flow recordings with
