@@ -74,9 +74,7 @@ tiny type, or density failures has not finished — start Step 1 on the pick imm
    (`codex exec`, screenshots only) when available. Rank by consensus **and** by
    `checks.json` (a concept that fails overflow / type-floor / targets cannot rank above one that
    passes, regardless of concept score).
-6. **Comparative panel (optional but strong):** include 1–2 peer product screenshots (or prior
-   baseline) in the same judge packet so isolation inflation doesn't invent a 9/10. Score the
-   candidate *relative* to peers as well as to the anchors.
+6. **Comparative panel (required for web/UI & product craft):** include 1–3 real reference site or app screenshots (e.g. Lovevery, Pok Pok, Apple TV+, Stripe Press, Linear, NYT Games) plus the prior baseline in the same judge packet so isolation inflation never invents a 9/10 and critics calibrate whitespace, border weight, and button restraint directly against shipped first-party craft.
 7. **Stop and show the user the ranked shortlist with screen sheets.** The pick is theirs.
    Never take a direction deep without it.
 
@@ -88,6 +86,7 @@ The critic only sees evidence, so evidence is the product. Build `scripts/round.
 | Evidence | What it is | Why |
 |---|---|---|
 | **Screen sheet** per device | every screen × state at device size, labelled with the scenario id | the critic's contact sheet |
+| **1:1 component crop sheet** | native 1×/2× zoomed crops of cards, buttons, forms, and nav headers | exposes 2–6 px border overlaps, nested outlines, and tight padding that full-page screenshots hide |
 | **Flow recordings** | a Playwright bot plays each key flow on every device at once, stitched side by side (phone · tablet · TV), with `marks.json` | flows, timing, motion, cross-device cause→effect |
 | **Automatic checks** (`checks.json`) | tap targets ≥ 44 pt (or platform minimum), WCAG AA text contrast, overflow/clipping, type-floor failures, label wrap > N lines, words on no-words surfaces, taps per flow, scenario acknowledgement | objective rows; catches regressions critics miss |
 | **Coverage matrix** | the matrix with each cell linked to a shot or marked missing | state completeness at a glance |
@@ -101,6 +100,10 @@ Rules that make the evidence trustworthy:
 - Device frames at true CSS size (phone 390×844, tablet 820×1180, TV 1920×1080, Watch ~184×224
   for 41mm-class or the product's declared size), shot at 2×. **Never** grade craft from a
   cropped marketing hero of a Watch floating on a desktop page.
+- **Never grade polish solely from tall full-page screenshots.** Long pages (`4000+ px` tall) get
+  downscaled by vision models so rotated `::after` corner glitches, heavy double borders, nested
+  image frames, and cramped badge gaps disappear. Always shoot native `1:1` component crops of
+  cards, buttons, and forms plus real peer reference screenshots in every round.
 - Run **`checks.json` before critics**. A failing overflow / type-floor / target check is a hard
   gate for that row; don't ask a critic to "feel" a bug the rig already measured.
 - Keep each round's evidence under `critic/rounds/NN/`, committing only the small files (marks,

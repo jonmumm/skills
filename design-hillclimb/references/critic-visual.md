@@ -12,11 +12,12 @@ without evidence are worse than honest 6s.
 
 Read, in [repo path]: critic/SCORECARD.md (anchors; grade against the named references, never
 against previous rounds), critic/golden.md if present (you must prefer the user's side), [art
-direction / brand notes if any], and the evidence in critic/rounds/[NN]/: sheet-<device>.png and
-shots/ (view many at **full size**; crop to zoom on type, spacing, edges — desktop marketing
-pages with a tiny Watch illustration are invalid craft evidence), flows/<flow>.mp4 (extract
-frames around marks.json timestamps with ffmpeg; look at transitions frame by frame),
-checks.json (contrast, targets, overflow, type floor).
+direction / brand notes if any], 1–3 real reference peer screenshots (e.g. Lovevery, Apple TV+,
+Stripe Press, Pok Pok), and the evidence in critic/rounds/[NN]/: sheet-<device>.png, 1:1
+component/card crops (cards, buttons, forms at native zoom — never grade micro-polish from a
+tall downscaled full-page PNG alone), shots/, flows/<flow>.mp4 (extract frames around
+marks.json timestamps with ffmpeg; look at transitions frame by frame), and checks.json
+(contrast, targets, overflow, type floor).
 
 Grade the craft: identity (would you recognise this product from one cropped screen?), cohesion
 across devices, typography (scale, rhythm, measure, numerals, wraps), spacing and alignment,
@@ -25,9 +26,12 @@ well, not pasted rectangles), iconography, motion (does each transition explain 
 effect?), and device-specific fitness (thumb zones on phone, 3 m readability and safe areas on
 TV, arm's-length glance on Watch, giant juicy targets for small kids). If checks.json flags
 overflow, type-floor, or targets, those rows cannot score above 5 without a clear false-positive
-note. Name AI-slop tells explicitly: gradient washes, glassmorphism, rounded dark cards
-everywhere, initials-in-squares, emoji, generic sans, identical card grids, left-border accent
-cards, crumb-bar multi-actions, decorative tallies that read as charts.
+note. Name AI-slop and false-craft tells explicitly: gradient washes, glassmorphism, rounded dark
+cards everywhere, initials-in-squares, emoji, generic sans, identical card grids, left-border
+accent cards, crumb-bar multi-actions, decorative tallies that read as charts, **nested-border
+soup** (outer card border + inner image border + art's own frame), **fake CSS craft gimmicks**
+(rotated/offset `::after` rectangles poking through borders, crooked card tilts, heavy 2–3px
+cartoon button drop-shelves), and **cramped vertical gaps** (`< 8px` badge-to-heading collisions).
 
 Output (final message only):
 1. A table: every scorecard row, score 1–10, 1–2 sentences of concrete evidence (shot name /
