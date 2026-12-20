@@ -253,3 +253,4 @@ polish.
 - `references/critic-prompt.md` — the fresh-critic prompt, ready to fill in.
 - `references/evidence-rig.md` — round.sh, recorder, phone strip, audio report patterns.
 - `references/case-study-story-nook.md` — rounds, what moved each row, costs, plateau analysis.
+- `references/case-study-paper-mountain-video-blind-ab.md` — 10-round order-debiased blind AB+BA `gemini-decision-1` video/audio hill-climb (0-PNG slice harness, factorial video/audio ablation, Logic/GarageBand EXS+CAF studio sampler, cepstrum gate, 14/14 sweep for `$0.0315`).
