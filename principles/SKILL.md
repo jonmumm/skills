@@ -1,6 +1,7 @@
 ---
 name: principles
-description: The 10 operating principles for building software with AI agents — when to use them, what failure mode each one prevents, and which skills operationalize them. Use when bootstrapping a new project, reviewing an agent workflow that drifted, deciding between tactical fixes and structural changes, or whenever the conversation turns from "what to build" to "how to build it well". Triggers on "principles", "commandments", "how should we work with agents", "what's our philosophy", or when an agent loop is producing low-quality output and you need to diagnose which principle was violated.
+description: >-
+  Ten operating principles for building software with AI agents and the failure each prevents. Use for "principles", "how should we work with agents", "what's our philosophy", or diagnosing an agent loop that produces low-quality output.
 ---
 
 # Principles for Building with Agents

@@ -1,6 +1,7 @@
 ---
 name: aeo-audit
-description: Multi-engine Answer Engine Optimization (AEO) audit and repeatable monitoring loop across Claude, Codex/ChatGPT, and Gemini using clean-room CLI runs with web search fan-out capture. Builds a frozen buyer-vs-category question set, separates mentioned/cited/recommended outcomes, audits cited 404s and brand accuracy, builds AI-citation outreach lists, ranks evidence-backed fixes, and supports dated recurring reruns. Use when asked to run an AEO audit, check AI search visibility, inspect AI search queries, diagnose why competitors get recommended, or rerun a scheduled AEO check.
+description: >-
+  Audit how Claude, ChatGPT and Gemini mention, cite and recommend a brand, then rank fixes. Use for an AEO audit, AI search visibility, why competitors get recommended, or a scheduled AEO rerun.
 ---
 
 # Multi-Engine AEO Audit (`aeo-audit`)

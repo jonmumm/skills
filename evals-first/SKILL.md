@@ -1,13 +1,7 @@
 ---
 name: evals-first
-description: >
-  Evals-first development: write evaluations before specs, code, or designs.
-  Evals become the guardrails that condition the agent to write better specs,
-  clearer requirements, and code that works on the first try. Use when starting
-  a new feature, project, or initiative. Use when the user says "evals first",
-  "start with evals", "write evals", "evaluation-driven", or wants to establish
-  quality guardrails before building. Also use when converting guides, papers,
-  or domain knowledge into enforceable evals.
+description: >-
+  Write evaluations before specs, code or designs so they act as guardrails. Use when starting a feature or project, for "evals first", "write evals", "evaluation-driven", or turning guides and domain knowledge into enforceable evals.
 ---
 
 # Evals-First Development

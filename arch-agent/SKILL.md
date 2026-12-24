@@ -1,12 +1,7 @@
 ---
 name: arch-agent
-description: >
-  Local routine that runs improve-codebase-architecture unattended on Jon's recently active repos:
-  once a week per repo it implements the strongest deepening opportunity test-first as a draft PR
-  and emails Jon the link from sre@mumm.dev; every day it revises open proposals Jon commented on.
-  Past proposals' PR comments are its memory. Use when asked to "run improve-codebase-architecture
-  regularly", "weekly architecture PRs", "architecture agent", "propose refactors automatically",
-  "arch-agent", or "/arch-agent run" (the scheduled run).
+description: >-
+  Scheduled local routine that opens weekly architecture-improvement draft PRs on Jon's active repos and revises them from Jon's comments. Use for "arch-agent", "weekly architecture PRs", "propose refactors automatically", or "/arch-agent run".
 dependsOn:
   - jonmumm/skills@sre-agent
 ---

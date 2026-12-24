@@ -1,14 +1,7 @@
 ---
 name: tlaplus
-description: >
-  Formal verification of system designs using TLA+ and the TLC model checker.
-  Models concurrent state machines, finds race conditions, deadlocks, and invariant
-  violations before any code is written. Also verifies pure algorithm invariants by
-  exhaustively checking all input combinations. Use when the user says "tlaplus", "tla+",
-  "formal verification", "model check", "verify my design", "check for race conditions",
-  "state space", "verify concurrency", "find bugs", "verify algorithm", or when working
-  on systems with shared mutable state, offline sync, queues, distributed coordination,
-  multi-agent orchestration, or complex pure functions with subtle invariants.
+description: >-
+  Model-check designs and algorithms with TLA+ and TLC to find race conditions, deadlocks and invariant violations. Use for "tla+", "formal verification", "model check", "verify concurrency", or designs with shared state, sync, queues or distributed coordination.
 dependsOn:
   - jonmumm/skills@grill-me
   - mattpocock/skills@tdd

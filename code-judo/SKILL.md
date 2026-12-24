@@ -1,11 +1,7 @@
 ---
 name: code-judo
-description: >
-  A harsh maintainability review that hunts for restructurings that delete complexity instead of
-  moving it: special cases bolted into unrelated flows, files growing past ~1k lines, shallow
-  wrappers, silent fallbacks over unclear invariants, logic in the wrong layer. Use for "code
-  judo", "thermo-nuclear review", a deep code-quality audit, the weekly hardening pass alongside
-  CRAP and mutation testing, or before merging a large agent-written change.
+description: >-
+  Harsh maintainability review that looks for restructurings that delete complexity. Use for "code judo", "thermo-nuclear review", a deep code-quality audit, the weekly hardening pass, or before merging a large agent-written change.
 ---
 
 # Code judo

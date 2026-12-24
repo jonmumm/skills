@@ -1,11 +1,7 @@
 ---
 name: why
-description: >
-  Find out why code is the way it is: the commits, PRs, issues, chat threads, memory notes and
-  incidents that shaped it, with honest confidence levels for every claim. Use for "why does X
-  work this way", "why did we pick Y", "was this intentional", regressions ("when did this
-  break"), before removing something that looks dead, or as part of `architect` when a design
-  changes ownership or layering.
+description: >-
+  Find out why code is the way it is from commits, PRs, issues and incidents, with confidence levels. Use for "why does X work this way", "was this intentional", "when did this break", or before removing code that looks dead.
 ---
 
 # Why

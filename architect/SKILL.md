@@ -1,11 +1,7 @@
 ---
 name: architect
-description: >
-  Design before code for non-trivial work: ground in the existing system (`how`, `why`), sketch
-  types, signatures and module boundaries with stub bodies, design it at least twice (`arena`),
-  screen for shallow modules and leaky seams, then implement against the sketch and surface every
-  deviation. Scrap the sketch when the same workaround keeps appearing. Use for "architect this",
-  "design this", a new subsystem, a change that crosses module boundaries, or before a swarm.
+description: >-
+  Design before code: ground in the existing system, sketch types and module boundaries, design it twice, then implement against the sketch. Use for "architect this", "design this", a new subsystem, a change crossing module boundaries, or before a swarm.
 dependsOn:
   - jonmumm/skills@arena
   - jonmumm/skills@how

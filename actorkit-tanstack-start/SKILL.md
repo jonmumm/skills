@@ -1,11 +1,7 @@
 ---
 name: actorkit-tanstack-start
-description: >
-  Integrate actor-kit with TanStack Start/Router for server-rendered, real-time
-  stateful apps on Cloudflare Workers. Covers route loaders, server functions,
-  SSR hydration, WebSocket handoff, middleware, and E2E testing with Playwright.
-  Use when building a TanStack Start app with actor-kit, setting up actor-kit
-  server functions, or configuring the SSR-to-WebSocket hydration flow.
+description: >-
+  Integrate actor-kit with TanStack Start/Router on Cloudflare Workers: route loaders, server functions, SSR-to-WebSocket hydration, middleware and E2E tests. Use when building or configuring such an app.
 dependsOn:
   - jonmumm/skills@offensive-typesafety
   - jonmumm/skills@parse-at-boundary

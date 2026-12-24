@@ -1,13 +1,7 @@
 ---
 name: cast-party-game
-description: >
-  Build a new family "cast party game" in a day: a shared TV screen cast from the grown-up's
-  phone through the OpenGame (OGS) app, plus a grown-up phone and a kid's iPhone/iPad as
-  controllers. Covers the one-page spec, the room architecture (Cloudflare Worker + one Durable
-  Object per room with actor-kit), designing the TV page for the cloud stream, iOS/iPadOS device
-  gotchas, juice, testing and the gameplay-video recorder. OGS integration (catalogue, launcher,
-  profiles) is in /ogs-game. Use when starting a new game in this format ("new game for me and my
-  son", "make a game like Rocket Crew", "cast party game", "TV + phones game").
+description: >-
+  Build a new family TV + phones game cast through the OpenGame (OGS) app: spec, room architecture, TV page, device gotchas, testing and gameplay video. Use for "new game for me and my son", "a game like Rocket Crew", "cast party game". OGS integration is in ogs-game.
 dependsOn:
   - jonmumm/skills@ogs-game
   - jonmumm/skills@grill-me

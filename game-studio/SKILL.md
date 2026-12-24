@@ -1,11 +1,7 @@
 ---
 name: game-studio
-description: >
-  Run many game teams at once, wide and deep, toward one studio goal: parallel teams each own a
-  different game or a different version of one, share findings on a studio board, and a
-  coordinator consolidates insights, re-steers, prunes and spins up new teams, with Jon and the
-  kids as final judges. Use for "go wide and deep", "make a ton of games", "run a studio",
-  "parallel game teams", "agent teams for games", or planning several OGS games at once.
+description: >-
+  Run many game teams in parallel, each on a different game or version, with a coordinator who shares findings, prunes and re-steers. Use for "go wide and deep", "make a ton of games", "run a studio", "parallel game teams".
 ---
 
 # Game Studio (wide and deep)

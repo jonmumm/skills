@@ -1,6 +1,7 @@
 ---
 name: agent-teams
-description: Spawn and coordinate Claude Code Agent Teams — multiple Claude sessions sharing a task list and mailbox, with one lead coordinating teammates that can message each other directly. Use when the user wants parallel research, competing-hypothesis debugging, multi-perspective code review, or cross-layer feature work that's too coordinated for /nightshift or /swarm but too multi-agent for plain subagents. Triggers on "agent team", "claude-teams", "spawn teammates", "parallel review", "competing hypotheses", "team of claudes", or when the user mentions cmux claude-teams or CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS.
+description: >-
+  Coordinate several Claude Code sessions that share a task list and message each other. Use for "agent team", "claude-teams", "spawn teammates", competing hypotheses, or cross-layer work that needs more than plain subagents.
 ---
 
 # Claude Code Agent Teams

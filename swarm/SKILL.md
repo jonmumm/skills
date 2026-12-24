@@ -1,11 +1,7 @@
 ---
 name: swarm
-description: >
-  A multi-agent AI development workflow. Front-loads planning questions (grill-me),
-  then launches parallel agents in Git worktrees: a Feature agent builds from a backlog
-  via TDD, while CRAP, Mutation, and Acceptance agents continuously harden the codebase
-  using deterministic metrics. Use when the user says "swarm", "run the swarm",
-  "kick off a swarm", or wants to plan and then execute a long-running multi-agent run.
+description: >-
+  Plan with the user, then run parallel agents in worktrees: one builds a backlog with TDD while CRAP, mutation and acceptance agents harden it. Use for "swarm", "run the swarm", or a long multi-agent run.
 dependsOn:
   - jonmumm/skills@grill-me
   - jonmumm/skills@mutation-testing

@@ -1,11 +1,7 @@
 ---
 name: how
-description: >
-  Explain how a part of the codebase works before changing it: data flow, ownership, where state
-  lives, the seams, and the gotchas, at the level a senior engineer needs to build a working mental
-  model. Uses parallel read-only explorers for subsystems that span many files. Use for "how does
-  X work", "walk me through", "where should this live", "which layer owns this", or as the
-  grounding step of `architect` and `aaa-hillclimb`.
+description: >-
+  Explain how part of the codebase works before changing it: data flow, ownership, state, seams and gotchas. Use for "how does X work", "walk me through", "where should this live", "which layer owns this".
 ---
 
 # How

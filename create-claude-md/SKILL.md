@@ -27,6 +27,21 @@ then load only what they need (progressive disclosure).
 - User asks to "create CLAUDE.md", "set up this repo for agents", or "bootstrap agent context".
 - The project has an existing CLAUDE.md that is overly long or monolithic and needs restructuring.
 
+## Required Sections
+
+Every project CLAUDE.md follows this structure. Add any of these the template below leaves out:
+
+1. **Project** block — name, description, tech stack, build tool
+2. **Feedback commands** — ordered list of commands that must pass before committing
+3. **Knowledge base** — TOC linking to docs/ with progressive disclosure ("load only when relevant")
+4. **Core principles** — 3-5 rules specific to the project
+5. **Key conventions** — patterns, naming, architecture rules
+6. **Keeping docs current** — table mapping "if you change X, update Y"
+7. **Off-limits** — things that should never be touched without explicit approval
+8. **Git** — branch strategy, remote, hooks policy
+
+> Progressive disclosure is key: CLAUDE.md is a TOC, not a dump. Deep docs live in docs/.
+
 ## What to Do
 
 ### Phase 1: Pre-Flight Detection

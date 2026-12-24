@@ -1,11 +1,7 @@
 ---
 name: reflect
-description: >
-  End-of-session learning pass: three reviewers read this session's transcript from different
-  angles, a synthesizer turns their findings into concrete edits to specific skills, CLAUDE.md or
-  scripts, and anything a script, hook or test could enforce goes to a structural backlog instead
-  of more prose. Nothing is applied without the user's OK. Use for "reflect", "what did we learn",
-  after a long or bumpy session, or after the user had to correct the agent more than once.
+description: >-
+  End-of-session review that turns lessons into proposed edits to skills, CLAUDE.md or scripts, applied only with the user's OK. Use for "reflect", "what did we learn", after a long session or repeated corrections.
 ---
 
 # Reflect

@@ -1,14 +1,7 @@
 ---
 name: game-rig
-description: >
-  Shared, versioned evidence and QA rig for the family cast-party games (Bake Shop, Story Nook,
-  Rocket Crew, Peekaboo Garden, Night Flight, Juneau's Number Quest...). One per-game config file
-  (game-rig.config.ts) drives: a screen × viewport contact sheet; automatic checks for DOM overlays
-  on the TV's focal area, clipped text, repeated labels, taps with no feedback, hold-only controls
-  without a hint and the TV overscan safe area; a recorded multi-device session with real TV audio
-  judged by av-verdict (black/frozen/silent, camera jerk, pop-in, speech match); CRAP; HTTPS dev
-  server; stream-check; a Chromecast launcher with a hard timeout. Use instead of copying
-  stream-check.ts / dev-https.sh / crap.* / contact-sheet / record scripts between game repos.
+description: >-
+  Shared QA and evidence rig for the family cast-party games: contact sheets, layout checks, recorded multi-device sessions, CRAP, HTTPS dev server, stream-check and Chromecast launcher. Use instead of copying those scripts between game repos.
 ---
 
 # game-rig

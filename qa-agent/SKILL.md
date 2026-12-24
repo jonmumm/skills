@@ -1,12 +1,7 @@
 ---
 name: qa-agent
-description: >
-  Daily AI exploratory QA for Jon's apps, run entirely on Jon's Mac and working with /sre-agent.
-  A local scheduled task deploys each enrolled app's QA copy, has tester-army/e2e `explore` drive it
-  (plus a read-only production check) on Jon's ChatGPT plan, verifies every finding with a failing
-  test, and files confirmed bugs as deduplicated GitHub issues with Jon's gh login through
-  sre-agent's runtime. Use for "qa-agent", "daily QA", "explore my app every day", "AI QA", "bug
-  bash on a schedule", "enroll this repo in QA", or "/qa-agent run" (the scheduled daily run).
+description: >-
+  Daily AI exploratory QA of Jon's enrolled apps that verifies findings with failing tests and files GitHub issues. Use for "qa-agent", "daily QA", "explore my app every day", "enroll this repo in QA", or "/qa-agent run".
 dependsOn:
   - jonmumm/skills@sre-agent
   - jonmumm/skills@client-telemetry

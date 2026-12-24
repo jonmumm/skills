@@ -1,12 +1,7 @@
 ---
 name: ogs-game
-description: >
-  Make a web game OGS-compatible, new or existing (Rocket Crew, Night Flight, Trivia Jam…): the
-  catalogue entry and art kit, the TV page framed by the OGS TV launcher (ogs:start, ogs:suspend /
-  ogs:resume, sitting labels), the phone page in the OGS app's WebView (OGS name and avatar, no
-  name form), server-side token verification, the profile-kit tarball, the parked-audio gate and the
-  seam tests. Use when adding a game to OGS, "put this game in the OGS app", "make it work on the OGS
-  TV", "use the OGS profile", or when a game still has its own cast button.
+description: >-
+  Make a new or existing web game OGS-compatible: catalogue entry, TV launcher page, phone page in the OGS app, profiles, token checks and seam tests. Use for "put this game in the OGS app", "make it work on the OGS TV", "use the OGS profile".
 dependsOn:
   - jonmumm/skills@tdd
   - jonmumm/skills@seam-tester

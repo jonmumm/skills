@@ -1,6 +1,7 @@
 ---
 name: prune-tests
-description: Use mutation testing to find low-signal unit tests (ones that catch no mutant, or only catch mutants other tests already catch) and delete them without losing any bug-catching power. Use when the user says "prune tests", "delete bad tests", "too many unit tests", "tests that restate the code", "low-signal tests", "test bloat", or when agents keep burning time fixing brittle tests after refactors.
+description: >-
+  Use mutation testing to find and delete low-signal unit tests without losing bug-catching power. Use for "prune tests", "delete bad tests", "too many unit tests", "tests that restate the code", "test bloat".
 dependsOn:
   - jonmumm/skills@mutation-testing
   - jonmumm/skills@testing-trophy

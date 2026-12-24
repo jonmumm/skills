@@ -1,15 +1,7 @@
 ---
 name: imagegen
-description: >
-  Generate images for games and apps: picture-book pages, character sheets and poses, parallax
-  layers, tileable textures, sky plates / equirectangular maps, paint-overs of 3D renders, concept
-  art and UI mockups, app icons, OGS art kits, key art, logos, transparent props, and runtime story
-  illustrations (including a real child's likeness), plus 3D models from images (Meshy) and voice
-  lines (Gemini TTS). Picks the tool per job: the local model on this Mac (Qwen-Image 2.1 Turbo via
-  ComfyUI, free, non-commercial), Codex (ChatGPT plan), Grok Imagine and Muse (their CLIs, on
-  plan), Gemini image API and fal.ai (paid). Use for "make art", "generate an image/texture/icon/
-  sprite/skybox", "use the local model", "use grok/muse/codex/gemini/fal for images", "concept art",
-  "paint over this render", "put my son in the story", "turn this into a 3D model", "Meshy".
+description: >-
+  Generate images for games and apps (art, icons, textures, sprites, skyboxes, concept art, UI mockups, paint-overs, story illustrations), 3D models from images (Meshy) and voice lines, picking local, Codex, Grok, Muse, Gemini or fal per job. Use for "make art", "generate an image", "put my son in the story".
 ---
 
 # imagegen

@@ -1,10 +1,7 @@
 ---
 name: ai-sdk-testing
-description: >
-  Test code that uses the Vercel AI SDK (generateText, streamText, generateObject, streamObject)
-  without calling real LLM APIs. Uses MockLanguageModelV3, MockEmbeddingModelV3, simulateReadableStream,
-  and fetchMock patterns. Use when writing tests for any code that imports from 'ai', when
-  /nightshift, /swarm, or /ralph-tdd encounter AI SDK usage, or when testing streaming responses.
+description: >-
+  Test code that imports the Vercel AI SDK ('ai': generateText, streamText, generateObject, streamObject) without real LLM calls, using mock models and simulated streams.
 ---
 
 # AI SDK Testing

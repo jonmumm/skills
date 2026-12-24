@@ -1,11 +1,7 @@
 ---
 name: interrogate
-description: >
-  Adversarial multi-model review of a change: three reviewers from different model families
-  (Claude fable/opus plus Codex) read the same diff and rubric independently, then a lead
-  synthesizes consensus, lone findings and disagreements into a verdict. Use for "interrogate",
-  "tear this apart", "stress test this", risky changes (room state machines, cast path, money
-  guards, migrations), or before merging work an agent did unattended.
+description: >-
+  Adversarial review of a change by three reviewers from different model families, merged into one verdict. Use for "interrogate", "tear this apart", "stress test this", risky changes, or before merging unattended agent work.
 dependsOn:
   - jonmumm/skills@codex-review
 ---

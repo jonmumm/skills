@@ -1,12 +1,7 @@
 ---
 name: nightshift
-description: >
-  Autonomous AFK development loop. Sequentially works through a specs/bugs backlog:
-  grill-me preflight → evals-first surface → pick task → testing-trophy TDD →
-  progressive commits → eval stack (hooks → integration → e2e + screenshots →
-  LLM judges → codex review) → commit → morning briefing. Use when going AFK —
-  lunch, gym, overnight, weekend. Optionally provide duration so the agent can
-  scope work accordingly.
+description: >-
+  Work through a specs/bugs backlog autonomously while the user is away, with TDD, evals, progressive commits and a morning briefing. Use when going AFK: lunch, gym, overnight, weekend.
 dependsOn:
   - jonmumm/skills@grill-me
   - jonmumm/skills@evals-first

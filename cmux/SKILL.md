@@ -1,12 +1,7 @@
 ---
 name: cmux
-description: >
-  Manage cmux terminal workspaces and browser surfaces for parallel AI agent sessions. Create,
-  switch, monitor, and communicate between named workspaces. Automate embedded browsers with
-  navigation, DOM interaction, inspection, console/error capture, and session state management.
-  Use when running multiple Claude Code agents, when /swarm or /nightshift need terminal-level
-  orchestration, when automating browser testing via cmux surfaces, or when the user mentions
-  "cmux", "workspaces", "parallel agents", "orchestrator", or "cmux browser".
+description: >-
+  Manage cmux terminal workspaces and browser surfaces for parallel agent sessions. Use when the user mentions "cmux" or "cmux browser", or when swarm or nightshift needs terminal-level orchestration.
 ---
 
 # cmux

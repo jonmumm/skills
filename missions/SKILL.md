@@ -1,13 +1,7 @@
 ---
 name: missions
-description: >
-  Multi-milestone autonomous development for large goals. Decomposes a big objective
-  into milestones with validation gates. Orchestrator plans, workers build via TDD in
-  isolated worktrees, independent validators exercise the system as a black box against
-  a validation contract. Fix features close gaps. Converges until all milestones pass.
-  Use when the user says "mission", "missions", wants to build something large
-  (multi-feature, multi-day), or needs structured autonomous development beyond a
-  single backlog.
+description: >-
+  Multi-milestone autonomous development with TDD workers in worktrees and independent validators at each gate. Use for "mission", "missions", or a large multi-feature, multi-day build beyond a single backlog.
 ---
 
 # Missions

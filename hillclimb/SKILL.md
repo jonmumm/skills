@@ -1,15 +1,7 @@
 ---
 name: hillclimb
-description: >
-  Generic improvement loop for anything judged by quality rather than one number: a prompt, copy,
-  a component, a level, a skill, an API, a scene. Freeze a rubric and an evidence command, prove
-  the evaluators can tell bad from good, then loop: one change → fresh evidence → independent
-  evaluators (fresh each round, mixed model families, blind to the author) compare before vs after
-  → keep or revert → log. Pivot once at a plateau, then stop. Use for "hillclimb this", "keep
-  improving X until it's an 8", "iterate on this with critics", or any loop where an agent's own
-  opinion of its work isn't enough. For a single deterministic metric use `autoresearch`; for
-  whole games and multi-device products use `aaa-hillclimb` / `design-hillclimb`, which specialize
-  this loop.
+description: >-
+  Improve anything judged by quality (prompt, copy, component, level, skill, API) through one change at a time and independent critics. Use for "hillclimb this", "keep improving X until it's an 8". One metric: autoresearch. Games: aaa-hillclimb. Products: design-hillclimb.
 dependsOn:
   - jonmumm/skills@arena
   - jonmumm/skills@show-me-your-work

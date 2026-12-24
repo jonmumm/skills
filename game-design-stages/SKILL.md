@@ -1,12 +1,7 @@
 ---
 name: game-design-stages
-description: >
-  Staged game design methodology: design and validate a game's core mechanics before
-  writing any code. Uses LLM-simulated match logs + LLM eval judges to measure "fun"
-  quantitatively, then iterates the design until criteria converge, then transitions
-  to a deterministic engine. Use when starting a new game, when a game's rules are
-  unclear, when balance needs testing without a full implementation, or when you want
-  to validate mechanics at design speed rather than engineering speed.
+description: >-
+  Validate a game's core mechanics before coding, using simulated match logs and LLM judges to measure fun. Use when starting a new game, when rules are unclear, or when balance needs testing without an implementation.
 ---
 
 # Game Design Stages

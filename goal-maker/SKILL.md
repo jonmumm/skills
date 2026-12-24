@@ -1,6 +1,7 @@
 ---
 name: goal-maker
-description: Set up a rolling Scout/Judge/Worker task board with a charter, machine-truth state.yaml, and durable receipts for long-running autonomous coding work. Use when a goal is broad, multi-hour, ambiguous, recovery-flavored, or needs serial discipline (one active task at a time) instead of parallel teammates. Triggers on "goal-maker", "set up a goal", "create a charter", "rolling task board", "scout/judge/worker", "PM-owned board", or when the user wants long-running autonomous work that's NOT a parallel swarm and NOT a multi-milestone mission. Pairs with /grill-me upfront and /principles #10 (gates), #6 (find what's hard), and #4 (document intent).
+description: >-
+  Set up a Scout/Judge/Worker task board with a charter, state.yaml and receipts for long autonomous work done one task at a time. Use for "goal-maker", "set up a goal", "create a charter", "rolling task board", "scout/judge/worker".
 ---
 
 # Goal Maker

@@ -1,13 +1,7 @@
 ---
 name: sre-agent
-description: >
-  Install an SRE agent on a service repo: a GitHub Actions cron job that reads the service's
-  production logs every 15 minutes, groups errors by fingerprint, files or updates deduplicated
-  GitHub issues, reopens regressions, and (when allowed) has Claude attempt a test-first fix PR.
-  Cloudflare Workers Logs and TestFlight feedback (screenshots and crashes) built in; any other log
-  store through a command source. Use when asked
-  to "add an SRE agent", "watch my logs", "fix TestFlight feedback automatically", "auto-file issues from errors", "self-healing",
-  "deploy-sre-agent", "log monitoring cron", or "open PRs for production errors".
+description: >-
+  Install a cron agent that reads production logs or TestFlight feedback, files deduplicated GitHub issues and can attempt fix PRs. Use for "add an SRE agent", "watch my logs", "auto-file issues from errors", "self-healing", "log monitoring cron".
 dependsOn:
   - jonmumm/skills@wide-events-logging
 ---

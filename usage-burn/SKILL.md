@@ -1,12 +1,7 @@
 ---
 name: usage-burn
-description: >
-  Spend the rest of the week's Claude plan allowance on work that compounds: read the plan meter,
-  set a pace to land near 100% at the reset, pick work by "what is scarce now that building is
-  cheap", preflight the repos, launch one side session per independent piece, then steer on every
-  wake (sample usage, add or pause sessions to stay on pace, route results between sessions).
-  Use when Jon says he has unused usage/credits/allowance before a reset, "burn my credits",
-  "use all my usage", "I'm not using my plan", "keep agents busy until Monday", or "/usage-burn".
+description: >-
+  Spend the rest of the week's Claude allowance on work that compounds, pacing parallel sessions to land near 100% at the reset. Use for "burn my credits", "use all my usage", "I'm not using my plan", or "/usage-burn".
 dependsOn:
   - jonmumm/skills@aaa-hillclimb
   - jonmumm/skills@swarm

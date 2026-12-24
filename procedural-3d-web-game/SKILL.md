@@ -1,6 +1,7 @@
 ---
 name: procedural-3d-web-game
-description: Build stunning, playable 3D browser games, explorable worlds and interactive 3D explainers with Three.js, with models, textures and sound generated in code, using an art-directed brief, scripted playtests and a screenshot-and-critic loop that iterates every part of the scene to 8/10+. Use for requests to build a new 3D game or scene for the browser, to recreate a game or place in 3D, to make an interactive 3D lesson or visualization, or to improve the look, feel or performance of an existing Three.js project.
+description: >-
+  Build 3D browser games, explorable worlds and interactive 3D explainers with Three.js, with models, textures and sound generated in code. Use to create a 3D game, scene or lesson, or to improve an existing Three.js project.
 ---
 
 # Procedural 3D Web Game

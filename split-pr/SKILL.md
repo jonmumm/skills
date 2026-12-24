@@ -1,11 +1,7 @@
 ---
 name: split-pr
-description: >
-  Split an oversized PR (or local branch) into a few small, independently green,
-  reviewer-aligned PRs using GitHub's native stacked pull requests (gh-stack),
-  and retire the original PR gracefully. Use when asked to "split this PR",
-  "break this up into smaller PRs", "stack this", "this PR is too big", or when
-  a diff spans multiple owners/concerns that would review better separately.
+description: >-
+  Split an oversized PR or branch into small, independently green stacked PRs with gh-stack. Use for "split this PR", "break this up into smaller PRs", "stack this", "this PR is too big".
 ---
 
 # Split PR

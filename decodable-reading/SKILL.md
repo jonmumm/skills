@@ -1,11 +1,7 @@
 ---
 name: decodable-reading
-description: >
-  Build early-reading features that follow systematic synthetic phonics: a child's known sounds,
-  decodable-word checking, sound buttons, tricky words, leveled progression and karaoke read-along,
-  with generated stories that only ask a child to read what they can decode. Use for kids' reading
-  apps and games ("help my kid learn to read", "phonics", "decodable stories", "sound it out",
-  "leveled readers", "like Songbirds / Oxford Reading Tree", "karaoke text").
+description: >-
+  Build early-reading features on systematic synthetic phonics: known sounds, decodable-word checks, sound buttons, leveled stories, karaoke text. Use for kids' reading apps, "phonics", "decodable stories", "sound it out", "leveled readers".
 ---
 
 # Decodable reading

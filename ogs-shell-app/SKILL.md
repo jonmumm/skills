@@ -1,13 +1,7 @@
 ---
 name: ogs-shell-app
-description: >
-  Turn a phone-and-TV web game into its own App Store app on the OGS shell, "in an afternoon":
-  `pnpm create ogs-game` (a new game: Worker + one Durable Object per room with actor-kit, TV and
-  phone pages, the Expo shell app, CI) or `pnpm create ogs-app` (an existing game), then preview
-  deploy, the iOS Simulator with the TV on its external display, the TV performance budget,
-  AirPlay / Chromecast / browser-TV tiers, and App Store prep (bundle id, EAS, TestFlight,
-  guidelines 4.2.6 and 4.3). Use for "make this game its own app", "ship it on TestFlight",
-  "new OGS shell app", "create-ogs-game", "AirPlay the TV", or another app in the OGS network.
+description: >-
+  Turn a phone-and-TV web game into its own App Store app on the OGS shell, from scaffold to TestFlight. Use for "make this game its own app", "ship it on TestFlight", "create-ogs-game", "create-ogs-app", "AirPlay the TV".
 ---
 
 # Ship a phone-and-TV game as its own app (OGS shell)

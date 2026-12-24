@@ -1,12 +1,7 @@
 ---
 name: orwell-rules
-description: >
-  Apply George Orwell's six rules for clear writing to any prose you produce —
-  PR descriptions, commit messages, code comments, docs, RFCs, Slack updates,
-  emails, and writeups. Cut jargon, prefer short words, kill needless words,
-  favor the active voice, and drop stale metaphors. Use when writing or
-  editing prose, when asked to "make this clearer", "tighten this up", "plain
-  English", "apply Orwell", or when reviewing writing for clarity.
+description: >-
+  Apply Orwell's six rules for clear writing to PRs, commits, docs, emails and other prose. Use when writing or editing prose, or for "make this clearer", "tighten this up", "plain English", "apply Orwell".
 ---
 
 # Orwell's Rules

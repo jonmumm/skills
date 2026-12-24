@@ -1,13 +1,7 @@
 ---
 name: client-telemetry
-description: >
-  Homegrown client telemetry for browser, React Native/Expo and Swift apps on Cloudflare: errors,
-  session lifecycle and product events buffered on the device, posted to the project's own Worker,
-  and re-emitted as wide events in Workers Logs, where /sre-agent files issues. Includes a tested
-  TypeScript reference (client buffer + POST /events route) that each project copies in. Use when
-  asked about "client errors", "crash reporting", "client logs", "frontend telemetry", "capture
-  browser errors", "React Native errors", "report crashes from the iPad", or "why didn't we hear
-  about that error".
+description: >-
+  Add client error, session and product-event reporting to browser, React Native/Expo or Swift apps through the project's own Worker. Use for "client errors", "crash reporting", "frontend telemetry", "report crashes from the iPad".
 dependsOn:
   - jonmumm/skills@wide-events-logging
   - jonmumm/skills@sre-agent

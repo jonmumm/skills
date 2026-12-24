@@ -1,19 +1,7 @@
 ---
 name: autoresearch
-description: >
-  A hypothesis-generating loop that validates itself, run entirely inside Claude
-  Code. Claude proposes a change, runs a fixed-budget experiment, measures a
-  deterministic metric, then git-commits wins and git-reverts losses — repeating
-  ~10–100x while you're AFK. The harness is `/loop` (single agent iterating) or
-  `/agent-teams` (a proposer + a validator/judge running in parallel) — no
-  external scripts, full progress visible in the session. Use whenever there's
-  a single scalar metric to push (lower KL / RMSE / loss / latency, higher
-  accuracy / score / win-rate / pass-rate) and the validation runs end-to-end
-  without human judgment. Works on simulators, fitting routines, portfolio
-  optimizers, eval pass rates, hyperparameter tuning, solver tuning, fuzzing,
-  perf budgets, prompt scores — anything optimizable. Triggers: "autoresearch",
-  "run autoresearch", "optimize this overnight", "AFK optimize", "autonomous
-  experiments", "iterate until <metric> hits <target>".
+description: >-
+  Autonomous experiment loop for one measurable metric (loss, latency, accuracy, win rate, eval pass rate): change, measure, commit wins, revert losses. Use for "autoresearch", "optimize this overnight", "AFK optimize", "iterate until <metric> hits <target>".
 ---
 
 # Autoresearch — Self-Validating Hypothesis Loop

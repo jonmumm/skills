@@ -1,6 +1,7 @@
 ---
 name: crap
-description: Measure and lower CRAP (Change Risk Anti-Patterns) — a metric that fuses cyclomatic complexity and test coverage to surface fragile code. Use when verifying test quality after a feature, gating PRs, refactoring legacy code, setting up a new project's quality bar, or whenever the user mentions "CRAP score", "complexity", "Change Risk Anti-Patterns", or wants to know which functions are most likely to break. Pair with mutation-testing so coverage is meaningful, not superficial.
+description: >-
+  Measure and lower CRAP scores (complexity combined with test coverage) to find fragile code. Use for "CRAP score", "Change Risk Anti-Patterns", complexity, gating PRs, or finding which functions are most likely to break.
 ---
 
 # CRAP — Change Risk Anti-Patterns

@@ -1,13 +1,7 @@
 ---
 name: autodesign
-description: >
-  Two-phase design loop like /swarm but for visual design. EXPLORE: launches N parallel
-  subagents in Figma — each designs a distinct concept on its own page simultaneously,
-  then cross-model consensus (Claude + Codex) picks the winner. DEEP: iterates the
-  chosen concept with critique → impeccable skills → fixes until it converges.
-  Use when starting a new UI from scratch or iterating an existing design, when asked
-  to "autodesign", "explore designs", "design this in Figma", "go wide then deep", or
-  "make it look good".
+description: >-
+  Visual design loop in Figma: parallel subagents explore distinct concepts, a cross-model vote picks one, then critique and fix until it converges. Use for "autodesign", "explore designs", "design this in Figma", "go wide then deep".
 dependsOn:
   - jonmumm/skills@evals-first
   - jonmumm/skills@codex-review

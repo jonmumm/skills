@@ -1,11 +1,7 @@
 ---
 name: actorkit-storybook-testing
-description: >
-  Test actor-kit state machines in Storybook using mock clients and play functions.
-  Covers static snapshots, interactive state transitions, event interception, and
-  multi-actor nesting. Especially suited for game UIs with complex state progressions.
-  Use when building Storybook stories for actor-kit components, testing game states,
-  or setting up play function interactions with mock actor clients.
+description: >-
+  Test actor-kit components in Storybook with mock clients and play functions. Use when building stories for actor-kit components, testing game states, or mocking actor clients.
 dependsOn:
   - jonmumm/skills@react-composable-components
   - jonmumm/skills@storybook-play-testing

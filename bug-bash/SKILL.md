@@ -1,12 +1,7 @@
 ---
 name: bug-bash
-description: >
-  Parallel e2e exploration blitz on a single app. Generates 6 charters with diverse
-  testing postures (first-time user, power user, error paths, accessibility, edge cases,
-  adversarial), launches them as concurrent `e2e explore` runs coordinated to avoid
-  collision, merges and deduplicates findings, then verifies each with a failing test.
-  Use for "bug bash", "bash the app", "explore everything", "find all the bugs",
-  "QA blitz", "parallel exploration", or "e2e bug bash".
+description: >-
+  Parallel e2e exploration of one app from six testing angles, with findings deduplicated and each verified by a failing test. Use for "bug bash", "bash the app", "explore everything", "find all the bugs", "QA blitz".
 dependsOn:
   - jonmumm/skills@qa-agent
 ---

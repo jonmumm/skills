@@ -1,13 +1,7 @@
 ---
 name: parse-at-boundary
-description: >
-  Enforce the "parse, don't validate" discipline at every system edge.
-  Data crossing a trust boundary must be parsed through a schema before
-  entering application logic. Language-agnostic — covers TypeScript,
-  Python, Go, Swift, and Kotlin. Use when writing code that receives
-  external data (API responses, HTTP requests, env vars, file reads,
-  message queues) or when reviewing code that casts, asserts, or
-  accesses unvalidated external input.
+description: >-
+  Parse external data through a schema at every system edge, in any language. Use when writing code that receives API responses, requests, env vars, files or messages, or reviewing code that casts or trusts unvalidated input.
 ---
 
 # Parse at the Boundary

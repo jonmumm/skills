@@ -1,12 +1,7 @@
 ---
 name: storybook-play-testing
-description: >
-  Storybook play function integration testing for TanStack Start/Router apps.
-  Covers Vite config for blocking server code, router/query/theme decorators,
-  state mocking strategies (props, collections, React Query cache, actor-kit),
-  play function patterns, viewport coverage, and vitest browser test runner.
-  Use when writing Storybook stories, setting up Storybook in a TanStack Start
-  project, testing route-level pages, or adding play function interaction tests.
+description: >-
+  Set up Storybook and play-function tests for TanStack Start/Router apps: Vite config, decorators, state mocking, viewports and the vitest browser runner. Use when writing stories or testing route-level pages.
 dependsOn:
   - jonmumm/skills@actorkit-storybook-testing
   - jonmumm/skills@mutation-testing

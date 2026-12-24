@@ -1,13 +1,7 @@
 ---
 name: aaa-hillclimb
-description: >
-  Progressive self-improvement for an existing game: grade it like a first-party (Nintendo / AAA)
-  studio on an anchored scorecard, then loop — shoot fixed evidence (contact sheet, recorded
-  multi-screen session with real audio, phone strips, perf, audio report) → a FRESH critic
-  subagent scores every row and ranks fixes → one owner per coupled system fixes the top gaps →
-  repeat until every row ≥ 8 or the minimum stops rising. Use when a working game "looks clumsy",
-  "feels like all our other games", needs to go "closer to Nintendo / AAA", or for any
-  "keep improving until it's 8/10" request on a game that already plays end to end.
+description: >-
+  Improve a game that already plays end to end until it feels first-party (Nintendo / AAA): score fixed evidence, a fresh critic ranks fixes, repeat until every row is 8+. Use when a game "looks clumsy", "feels like our other games", or to "keep improving until 8/10".
 dependsOn:
   - jonmumm/skills@procedural-3d-web-game
   - jonmumm/skills@imagegen

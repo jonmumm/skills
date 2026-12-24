@@ -1,12 +1,7 @@
 ---
 name: ralph-creator
-description: >
-  Create AFK Ralph loop scripts for any task. Interrogates the user to nail down
-  requirements, then generates a complete .ralph/ directory with loop script,
-  backlog, progress tracking, and lessons file. Use when the user wants to run an
-  autonomous Claude loop, create a ralph script, go AFK on a task, run something
-  in a loop while away, batch-process work autonomously, or mentions "ralph",
-  "ralph creator", "afk loop", "create a loop", or "run this while I'm away".
+description: >-
+  Create an AFK Ralph loop for any task: interview the user, then generate a .ralph/ directory with script, backlog, progress and lessons. Use for "ralph", "afk loop", "create a loop", "run this while I'm away".
 ---
 
 # Ralph Creator

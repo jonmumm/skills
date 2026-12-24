@@ -1,13 +1,7 @@
 ---
 name: verify-on-device
-description: >
-  Give a project its own scripted proof that the real app works: generate a project-local
-  `verify-<app>` skill (Launch, Doctor, Drive, Evidence, Cleanup + a feature map of every role and
-  screen), prove it once end to end, and keep it honest with a maintenance pass. Ships
-  `av-verdict.mjs`, which fails a recorded clip on black/white screens, frozen video while audio
-  plays, and missing or silent audio. Use for "verify on device", "make a verify skill for this
-  repo", "prove it works on the TV/iPad", "audit the verify skill", before calling any cast, TV or
-  iPad bug fixed, or when a repo has no scripted way to drive the real app.
+description: >-
+  Create and maintain a project's scripted proof that the real app works on the TV, iPad or phone. Use for "verify on device", "make a verify skill for this repo", "prove it works on the TV/iPad", or before calling a device bug fixed.
 ---
 
 # Verify on device

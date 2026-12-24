@@ -1,13 +1,7 @@
 ---
 name: vsdd
-description: >
-  Verified Spec-Driven Development (VSDD) — a rigorous AI-native engineering methodology
-  that fuses Spec-Driven Development, Test-Driven Development, and adversarial verification
-  into a single pipeline. Use when the user says "vsdd", "spec-driven", "verified spec",
-  "adversarial review", "zero-slop", "full verification", "spec-first development",
-  "build this properly with specs", or wants a rigorous spec → test → implement → verify
-  workflow. Also use when asked for formal verification, mutation testing workflows, or
-  adversarial code review as part of a development process.
+description: >-
+  Verified Spec-Driven Development: spec, TDD, adversarial review and mutation testing in one pipeline. Use for "vsdd", "spec-driven", "verified spec", "spec-first", "zero-slop", "build this properly with specs".
 dependsOn:
   - jonmumm/skills@mutation-testing
   - jonmumm/skills@tlaplus
